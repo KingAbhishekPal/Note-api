@@ -1,0 +1,95 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    height: auto;
+    width: 500px;
+    margin-top: 50px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: burlywood;
+
+}
+
+h1 {
+    margin: 20px;
+    font-weight: bolder;
+
+}
+.items-name{
+      width: 90%;
+}
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+
+}
+
+textarea {
+    width: 100%;
+    min-height: 80px;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #4794d3;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-group {
+    width: 100%;
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.ListCon {
+    
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            width: 90%;
+        
+}
+.listItems {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-radius: 8px;
+    background: #f5f5f5;
+}
+.button-group {
+    display: flex;
+    gap: 8px;
+}
